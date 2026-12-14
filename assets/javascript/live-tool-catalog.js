@@ -376,7 +376,12 @@
       const matchesSource = selectedSource === "all" || item.source === selectedSource;
       const matchesType = selectedType === "all" || item.category === selectedType;
       return matchesQuery && matchesSource && matchesType;
-    }).sort(compareItems);
+    });
+
+    if (sortSelect.value !== "shuffle") {
+      matchingItems.sort(compareItems);
+    }
+
     const fragment = document.createDocumentFragment();
 
     if (matchingItems.length === 0) {
@@ -444,6 +449,12 @@
       catalog.setAttribute("aria-busy", "false");
       status.textContent = "Live catalog unavailable.";
       return;
+    }
+
+    // Shuffle once so filtering keeps the same relative order.
+    for (let index = items.length - 1; index > 0; index -= 1) {
+      const otherIndex = Math.floor(Math.random() * (index + 1));
+      [items[index], items[otherIndex]] = [items[otherIndex], items[index]];
     }
 
     renderCatalog();
