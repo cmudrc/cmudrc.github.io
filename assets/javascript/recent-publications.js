@@ -27,7 +27,7 @@
   const pool = currentYear.length > 5 ? currentYear : recent;
   const sample = [];
 
-  while (sample.length < 3 && pool.length > 0) {
+  while (sample.length < 5 && pool.length > 0) {
     const index = Math.floor(Math.random() * pool.length);
     sample.push(pool.splice(index, 1)[0].item);
   }

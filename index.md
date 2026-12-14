@@ -55,7 +55,7 @@ application_areas:
 
 <section class="recent-publications" aria-labelledby="recent-publications-heading" data-recent-publications>
   <h2 id="recent-publications-heading">Recent publications</h2>
-  {% include publications compact=true limit=3 link=true %}
+  {% include publications compact=true limit=5 link=true %}
   {% assign first_recent_year = site.time | date: "%Y" | minus: 1 %}
   {% assign publication_years = site.data.citations | map: "Year" | uniq | sort %}
   {% for publication_year in publication_years %}
