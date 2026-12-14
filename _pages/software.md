@@ -38,6 +38,7 @@ header:
     <div class="catalog-control">
       <label for="tool-catalog-sort">Sort</label>
       <select id="tool-catalog-sort" aria-controls="tool-catalog">
+        <option value="shuffle">Shuffled</option>
         <option value="recent">Recently updated</option>
         <option value="title">Name, A–Z</option>
       </select>

@@ -53,7 +53,19 @@ application_areas:
 {% include feature_row id="application_intro" type="center" %}
 {% include feature_row id="application_areas" %}
 
-<section class="recent-publications" aria-labelledby="recent-publications-heading">
+<section class="recent-publications" aria-labelledby="recent-publications-heading" data-recent-publications>
   <h2 id="recent-publications-heading">Recent publications</h2>
-  {% include publications compact=true limit=5 link=true %}
+  {% include publications compact=true limit=3 link=true %}
+  {% assign first_recent_year = site.time | date: "%Y" | minus: 1 %}
+  {% assign publication_years = site.data.citations | map: "Year" | uniq | sort %}
+  {% for publication_year in publication_years %}
+    {% assign year_number = publication_year | plus: 0 %}
+    {% if year_number >= first_recent_year %}
+      {% capture candidates %}{% include publications compact=true year=publication_year link=true %}{% endcapture %}
+      <template data-publication-year="{{ year_number }}">
+        {{ candidates | normalize_whitespace }}
+      </template>
+    {% endif %}
+  {% endfor %}
 </section>
+<script defer src="{{ '/assets/javascript/recent-publications.js' | relative_url }}"></script>
