@@ -22,12 +22,12 @@ research_areas:
     excerpt: "Humans make things happen. We study individuals and teams as they create new products and systems."
     image_caption: "[**Marvin Meyer**](https://unsplash.com/@marvelous) on [*Unsplash*](https://unsplash.com)"
   - image_path: "https://images.unsplash.com/photo-1581094651181-35942459ef62?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
-    title: "AI/ML Supporting Design"
-    excerpt: "By building ML systems in response to human needs, we can give problem solvers computational superpowers."
+    title: "Computational Design Methods"
+    excerpt: "We build tools that help designers generate new concepts, simulate how they will perform, and find better designs within real-world constraints."
     image_caption: "[**ThisisEngineering**](https://unsplash.com/@thisisengineering) on [*Unsplash*](https://unsplash.com)"
   - image_path: "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
     title: "Human-AI Collaboration"
-    excerpt: "We elevate AI as a partner in the problem-solving process, helping teams achieve breakthrough solutions to wicked problems."
+    excerpt: "We study how people and AI divide up design work, make decisions together, and check that the results hold up."
     image_caption: "[**Adi Golstein**](https://unsplash.com/@adigold1) on [*Unsplash*](https://unsplash.com)"
 application_intro:
   - title: Application Domains
