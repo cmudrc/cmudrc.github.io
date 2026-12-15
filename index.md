@@ -31,20 +31,22 @@ research_areas:
     image_caption: "[**Adi Golstein**](https://unsplash.com/@adigold1) on [*Unsplash*](https://unsplash.com)"
 application_intro:
   - title: Application Domains
-  - excerpt: 'Across these research areas, we make fundamental advances in some important application domains. Here are a few of those.'
 application_areas:
-  - image_path: "https://images.unsplash.com/photo-1597765654525-5cb60d312ef6?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
-    title: "Additive Manufacturing"
-    excerpt: "We help designers capitalize on the new capabilities provided by additive manufacturing and 3D printing."
-    image_caption: "[**Tom Claes**](https://unsplash.com/@tomspentys) on [*Unsplash*](https://unsplash.com)"
-  - image_path: "https://images.unsplash.com/photo-1512772452758-275f069da6bf?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1770&q=80"
-    title: "Marine Renewable Energy"
-    excerpt: "As climate change continues to impact our world, we design new ways to generate electricity from the power of the ocean."
-    image_caption: "[**Matt Power**](https://unsplash.com/@thisispower) on [*Unsplash*](https://unsplash.com)"
-  - image_path: "https://images.unsplash.com/photo-1508444845599-5c89863b1c44?ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&ixlib=rb-1.2.1&auto=format&fit=crop&w=1769&q=80"
-    title: "Unmanned Aerial Vehicles"
-    excerpt: "Using unmanned aerial vehicles, or drones, we search for new opportunities to deliver goods and services to the people who need them most."
-    image_caption: "[**Alession Soggetti**](https://unsplash.com/@asoggetti) on [*Unsplash*](https://unsplash.com)"
+  - image_path: "https://images.unsplash.com/photo-1786788684863-334f3ab273f9?auto=format&fit=crop&w=900&h=600&q=80"
+    alt: "Exposed timber beams beneath a grid of skylights in an atrium"
+    title: "Buildings and Infrastructure"
+    excerpt: "We develop AI tools for low-carbon building design and model occupant behavior and community resilience."
+    image_caption: "[**Mantas Sinkevičius**](https://unsplash.com/photos/wooden-building-interior-with-grid-skylight-kEqK3o9P730) on [*Unsplash*](https://unsplash.com)"
+  - image_path: "https://images.unsplash.com/photo-1752614671052-92e18f534db1?auto=format&fit=crop&w=900&h=600&q=80"
+    alt: "A yellow robotic arm in a factory workcell"
+    title: "Advanced Manufacturing"
+    excerpt: "We develop tools for material selection, additive manufacturing, and process simulation, and study how people work with production equipment."
+    image_caption: "[**Oso-rio**](https://unsplash.com/photos/a-robot-arm-works-in-a-factory-setting-nM71nHjH4Vk) on [*Unsplash*](https://unsplash.com)"
+  - image_path: "https://images.unsplash.com/photo-1777221673309-217738aba82c?auto=format&fit=crop&w=900&h=600&q=80"
+    alt: "A small electric aircraft in flight"
+    title: "Aerospace and Mobility"
+    excerpt: "We study AI-assisted aircraft design and human–autonomy teaming in space, and model vehicle electrification and charging networks."
+    image_caption: "[**Niklas Jonasson**](https://unsplash.com/photos/a-small-white-airplane-flying-in-a-clear-blue-sky-Scl-Ogip27U) on [*Unsplash*](https://unsplash.com)"
 
 ---
 
