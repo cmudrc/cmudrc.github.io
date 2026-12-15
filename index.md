@@ -31,6 +31,7 @@ research_areas:
     image_caption: "[**Adi Golstein**](https://unsplash.com/@adigold1) on [*Unsplash*](https://unsplash.com)"
 application_intro:
   - title: Application Domains
+  - excerpt: 'We put these ideas to work in the places we live, the things we make, and the ways we get around, from city streets to outer space.'
 application_areas:
   - image_path: "https://images.unsplash.com/photo-1786788684863-334f3ab273f9?auto=format&fit=crop&w=900&h=600&q=80"
     alt: "Exposed timber beams beneath a grid of skylights in an atrium"
