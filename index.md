@@ -32,16 +32,16 @@ research_areas:
 application_intro:
   - title: Application Domains
 application_areas:
-  - image_path: "https://images.unsplash.com/photo-1760360324472-3c833eaf2d1e?auto=format&fit=crop&w=900&h=600&q=80"
-    alt: "A red construction crane against a glass and steel building façade"
+  - image_path: "https://images.unsplash.com/photo-1786788684863-334f3ab273f9?auto=format&fit=crop&w=900&h=600&q=80"
+    alt: "Exposed timber beams beneath a grid of skylights in an atrium"
     title: "Buildings and Infrastructure"
     excerpt: "We develop AI tools for low-carbon building design and model occupant behavior and community resilience."
-    image_caption: "[**Hiroya Nakashima**](https://unsplash.com/photos/construction-crane-against-modern-glass-building-1gOkzgOIWIA) on [*Unsplash*](https://unsplash.com)"
-  - image_path: "https://images.unsplash.com/photo-1795625090818-b7cf5364797c?auto=format&fit=crop&w=900&h=600&q=80"
-    alt: "A technician working on a large production machine"
+    image_caption: "[**Mantas Sinkevičius**](https://unsplash.com/photos/wooden-building-interior-with-grid-skylight-kEqK3o9P730) on [*Unsplash*](https://unsplash.com)"
+  - image_path: "https://images.unsplash.com/photo-1752614671052-92e18f534db1?auto=format&fit=crop&w=900&h=600&q=80"
+    alt: "A yellow robotic arm in a factory workcell"
     title: "Advanced Manufacturing"
     excerpt: "We develop tools for material selection, additive manufacturing, and process simulation, and study how people work with production equipment."
-    image_caption: "[**Donald Wu**](https://unsplash.com/photos/person-working-on-large-industrial-machine-CvXTmQC4NB4) on [*Unsplash*](https://unsplash.com)"
+    image_caption: "[**Oso-rio**](https://unsplash.com/photos/a-robot-arm-works-in-a-factory-setting-nM71nHjH4Vk) on [*Unsplash*](https://unsplash.com)"
   - image_path: "https://images.unsplash.com/photo-1777221673309-217738aba82c?auto=format&fit=crop&w=900&h=600&q=80"
     alt: "A small electric aircraft in flight"
     title: "Aerospace and Mobility"
